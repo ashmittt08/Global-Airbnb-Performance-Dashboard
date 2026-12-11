@@ -35,12 +35,4 @@ A 3-page **Power BI** dashboard analysing **279K Airbnb listings** and **5.3M re
 
 ---
 
-## 🚀 How to Use
-
-1. Download the dataset from the link above.
-2. Open the `.pbix` file in Power BI Desktop.
-3. Update the CSV file paths in **Transform data → Data source settings**, then click **Refresh**.
-
----
-
 **Author:** Ashmit Saxena · [LinkedIn](https://www.linkedin.com/in/your-profile)
