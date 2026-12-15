@@ -18,7 +18,8 @@ A 3-page **Power BI** dashboard analysing **279K Airbnb listings** and **5.3M re
 
 
 ### 3. Reviews, Seasonality & Trust
-<img width="987" height="732" alt="Screenshot 2026-12-11 200951" src="https://github.com/user-attachments/assets/b01d97f1-684d-487a-8f11-e949e17b19a5" />
+<img width="991" height="746" alt="image" src="https://github.com/user-attachments/assets/cf28879f-d692-4efd-b489-d1b3e6468d6d" />
+
 
 
 ---
